@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Color scheme generator</title>
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <form class="wrapper__choice">
+          <input type="color" class="input__color" />
+          <select name="color-mode-selector" id="color-mode-selector">
+            <option value="monochrome">Monochrome</option>
+            <option value="monochrome-dark">Monochrome-dark</option>
+            <option value="monochrome-light">Monochrome-light</option>
+            <option value="analogic">Analogic</option>
+            <option value="complement">Complement</option>
+            <option value="analogic-complement">Analogic-complement</option>
+            <option value="triad">Triad</option>
+          </select>
+          <button class="btn" type="submit" id="btn-get-scheme">
+            Get color scheme
+          </button>
+        </form>
+        <div class="content">
+          <div class="content__column column-1">
+            <div class="content__column-color"></div>
+            <div class="content__column-code"></div>
+          </div>
+          <div class="content__column column-2">
+            <div class="content__column-color"></div>
+            <div class="content__column-code"></div>
+          </div>
+          <div class="content__column column-3">
+            <div class="content__column-color"></div>
+            <div class="content__column-code"></div>
+          </div>
+          <div class="content__column column-4">
+            <div class="content__column-color"></div>
+            <div class="content__column-code"></div>
+          </div>
+          <div class="content__column column-5">
+            <div class="content__column-color"></div>
+            <div class="content__column-code"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
